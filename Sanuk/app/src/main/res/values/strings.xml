@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">Sanuk</string>
+    <string name="device_admin_label">Sanuk Device Admin</string>
+    <string name="device_admin_description">Enables Kiosk mode for Sanuk educational appliance.</string>
 </resources>

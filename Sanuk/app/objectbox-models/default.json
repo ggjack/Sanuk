@@ -1,0 +1,49 @@
+{
+  "_note1": "KEEP THIS FILE! Check it into a version control system (VCS) like git.",
+  "_note2": "ObjectBox manages crucial IDs for your object model. See docs for details.",
+  "_note3": "If you have VCS merge conflicts, you must resolve them according to ObjectBox docs.",
+  "entities": [
+    {
+      "id": "1:2458737774383399655",
+      "lastPropertyId": "4:4773837496986559496",
+      "name": "CurriculumData",
+      "properties": [
+        {
+          "id": "1:2389258649689162886",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:3225009498184091848",
+          "name": "content",
+          "type": 9
+        },
+        {
+          "id": "3:8986654199045158965",
+          "name": "subject",
+          "type": 9
+        },
+        {
+          "id": "4:4773837496986559496",
+          "name": "embedding",
+          "indexId": "1:2070642396276007508",
+          "type": 28,
+          "flags": 8
+        }
+      ],
+      "relations": []
+    }
+  ],
+  "lastEntityId": "1:2458737774383399655",
+  "lastIndexId": "1:2070642396276007508",
+  "lastRelationId": "0:0",
+  "lastSequenceId": "0:0",
+  "modelVersion": 5,
+  "modelVersionParserMinimum": 5,
+  "retiredEntityUids": [],
+  "retiredIndexUids": [],
+  "retiredPropertyUids": [],
+  "retiredRelationUids": [],
+  "version": 1
+}
