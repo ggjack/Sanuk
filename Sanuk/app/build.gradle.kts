@@ -2,7 +2,6 @@ plugins {
     alias(libs.plugins.android.application)
     id("com.android.legacy-kapt") version "9.2.0"
     alias(libs.plugins.compose.compiler)
-    alias(libs.plugins.objectbox)
 }
 
 android {
@@ -65,10 +64,7 @@ dependencies {
     implementation(libs.androidx.ui.graphics)
     implementation(libs.androidx.ui.tooling.preview)
     implementation(libs.androidx.material3)
-
-    implementation(libs.objectbox.android)
-    implementation(libs.objectbox.kotlin)
-    "kapt"(libs.objectbox.processor)
+    implementation(libs.androidx.security.crypto)
 
     implementation(libs.androidx.appcompat)
     implementation(libs.androidx.constraintlayout)

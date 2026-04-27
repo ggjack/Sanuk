@@ -3,5 +3,4 @@ plugins {
     alias(libs.plugins.android.application) apply false
     id("com.android.legacy-kapt") version "9.2.0" apply false
     alias(libs.plugins.compose.compiler) apply false
-    alias(libs.plugins.objectbox) apply false
 }

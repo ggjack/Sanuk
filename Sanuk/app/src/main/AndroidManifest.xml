@@ -17,6 +17,7 @@
             android:exported="true"
             android:launchMode="singleInstance"
             android:stateNotNeeded="true"
+            android:windowSoftInputMode="adjustResize"
             android:theme="@style/Theme.Sanuk">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
