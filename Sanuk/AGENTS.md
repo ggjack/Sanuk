@@ -19,3 +19,4 @@ Sanuk is an Android Custom Launcher designed solely for promoting learning and c
 *   [Phase 2, 3, 4 PRD Archive](docs/prds/PRD_PHASE_2_3_4.md)
 *   [Phase 5 PRD: Fixes & File-Based Context](docs/prds/PRD_PHASE_5.md)
 *   [Phase 6 PRD: IME & UI Performance](docs/prds/PRD_PHASE_6.md)
+*   [Phase 7 PRD: Persistent Threads & UI Redesign](docs/prds/PRD_PHASE_7.md)
